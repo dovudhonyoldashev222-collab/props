@@ -1,0 +1,42 @@
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background-color: #0f172a;
+  color: white;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+}
+
+.logo:hover {
+  color: #38bdf8;
+}
+
+/* search input */
+header input {
+  flex: 1;
+  max-width: 400px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+header input:focus {
+  box-shadow: 0 0 0 2px #38bdf8;
+}
+
+header p {
+  background-color: #1e293b;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
